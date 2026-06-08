@@ -1,0 +1,37 @@
+<!-- MAIN HEADER & NAVIGATION -->
+<header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center space-x-3">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-teal-400 to-cyan-500 flex items-center justify-center shadow-lg shadow-teal-500/20 transition-all duration-500" id="logo-box">
+                <span class="text-slate-950 font-title text-2xl font-bold">â™Š</span>
+            </div>
+            <div>
+                <h1 class="text-xl font-bold font-title tracking-wide bg-gradient-to-r from-teal-400 to-cyan-300 bg-clip-text text-transparent transition-all duration-500" id="logo-text">GEMINI CITY</h1>
+                <p class="text-xs text-slate-400 font-light" id="sub-logo-text">à¸¡à¸«à¸²à¸™à¸„à¸£à¹ à¸«à¹ˆà¸‡à¸ªà¸²à¸¢à¸¥à¸¡à¹ à¸¥à¸°à¸ªà¸•à¸´à¸›à¸±à¸ à¸ à¸²</p>
+            </div>
+        </div>
+
+        <!-- Nav Links (Desktop) -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+            <a href="#city-map" class="hover:text-teal-400 transition-colors">à¹ à¸œà¸™à¸œà¸±à¸‡à¹€à¸¡à¸·à¸­à¸‡</a>
+            <a href="#traits" class="hover:text-teal-400 transition-colors">à¸­à¸±à¸•à¸¥à¸±à¸ à¸©à¸“à¹Œà¸žà¸¥à¹€à¸¡à¸·à¸­à¸‡</a>
+            <a href="#compatibility" class="hover:text-teal-400 transition-colors">à¸•à¸£à¸§à¸ˆà¸„à¸§à¸²à¸¡à¹€à¸‚à¹‰à¸²à¸ à¸±à¸™à¹„à¸”à¹‰</a>
+            <a href="#careers" class="hover:text-teal-400 transition-colors">à¸¢à¹ˆà¸²à¸™à¸­à¸²à¸Šà¸µà¸ž</a>
+            <a href="https://microtronic-thailand.github.io/micro-payment/" target="_blank" rel="noopener noreferrer" class="text-teal-400 hover:text-cyan-300 transition-colors flex items-center gap-1 font-semibold">
+                <i class="fa-solid fa-wallet"></i> Micro Donate&Payment
+            </a>
+        </nav>
+
+        <!-- Dual Personality Toggle Button -->
+        <div class="flex items-center space-x-3">
+            <span class="text-xs text-slate-400 hidden sm:inline" id="mode-status-text">à¹‚à¸«à¸¡à¸”à¸§à¸´à¹€à¸„à¸£à¸²à¸°à¸«à¹Œà¸‚à¹‰à¸­à¸¡à¸¹à¸¥</span>
+            <button onclick="togglePersonality()" class="relative inline-flex h-8 w-16 items-center rounded-full bg-slate-800 transition-colors duration-500 focus:outline-none border border-slate-700" id="mode-toggle">
+                <span class="sr-only">à¸ªà¸¥à¸±à¸šà¸ªà¸­à¸‡à¸šà¸¸à¸à¸¥à¸´à¸</span>
+                <span class="absolute left-1 flex h-6 w-6 items-center justify-center rounded-full bg-gradient-to-r from-teal-400 to-cyan-500 text-slate-950 transition-all duration-500" id="toggle-knob">
+                    <i class="fa-solid fa-brain text-xs" id="toggle-icon"></i>
+                </span>
+            </button>
+        </div>
+    </div>
+</header>

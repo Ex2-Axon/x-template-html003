@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunaria: มหานครแห่งกรกฎ (The City of Cancer)</title>
+    <link rel="stylesheet" href="assets/tailwind.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-950 text-slate-100 overflow-x-hidden min-h-screen flex flex-col">
+
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" id="starfield"></div>
+    <div data-include="components/header.html"></div>
+
+    <main class="flex-grow relative z-10 space-y-20">
+        <div data-include="components/hero.html"></div>
+        <div data-include="components/city-map.html"></div>
+        <div data-include="components/mood-control.html"></div>
+        <div data-include="components/nostalgia.html"></div>
+        <div data-include="components/compatibility.html"></div>
+        <div data-include="components/balance.html"></div>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <div id="custom-alert" class="fixed bottom-6 right-6 z-50 bg-slate-900 border border-emerald-500/50 text-slate-100 px-5 py-4 rounded-2xl shadow-2xl transition-all duration-300 transform translate-y-24 opacity-0 max-w-xs sm:max-w-sm flex items-start gap-3">
+        <div class="p-2 bg-emerald-500/10 rounded-lg text-emerald-400">
+            <i data-lucide="check-circle" class="w-5 h-5"></i>
+        </div>
+        <div>
+            <h5 class="font-title font-medium text-emerald-400 text-sm">สำเร็จ!</h5>
+            <p id="alert-message" class="text-xs text-slate-300 mt-1">ความทรงจำของคุณถูกประทับไว้บนผืนดินลูนาเรียเรียบร้อยแล้ว</p>
+        </div>
+    </div>
+
+    <script src="assets/load-components.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>

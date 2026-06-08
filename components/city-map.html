@@ -1,0 +1,120 @@
+<section id="city-map" class="py-20 px-4 max-w-7xl mx-auto border-b border-slate-900">
+    <div class="text-center mb-12">
+        <h2 class="font-title text-3xl sm:text-4xl font-bold text-sky-200 mb-4">สถาปัตยกรรมแลนด์มาร์กแห่งลูนาเรีย</h2>
+        <p class="text-slate-400 max-w-2xl mx-auto">
+            คลิกเลือกสถานที่ต่างๆ บนแผนที่ผังเมืองจำลอง เพื่อสำรวจว่าสถาปัตยกรรมแต่ละส่วนสะท้อนลักษณะนิสัยอันโดดเด่นของชาวราศีกรกฎอย่างไรบ้าง
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 flex flex-col justify-between min-h-[450px] relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-indigo-950/10 via-transparent to-sky-950/10 pointer-events-none"></div>
+            <span class="text-xs text-sky-400 font-medium tracking-wider uppercase mb-4 block relative z-10 flex items-center gap-1.5">
+                <i data-lucide="navigation" class="w-4 h-4"></i> Interactive City Grid
+            </span>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 my-auto relative z-10">
+                <button onclick="selectLandmark('defensive')" id="btn-defensive" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-defensive">1</span>
+                        <i data-lucide="shield" class="w-5 h-5 text-sky-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">ป้อมปราการเปลือกปู</h3>
+                        <p class="text-xs text-slate-400">ด่านหน้ารอบเมืองที่แข็งแกร่ง</p>
+                    </div>
+                </button>
+                <button onclick="selectLandmark('family')" id="btn-family" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-family">2</span>
+                        <i data-lucide="home" class="w-5 h-5 text-emerald-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">มหาวิหารแห่งบ้าน</h3>
+                        <p class="text-xs text-slate-400">ใจกลางอันแสนอบอุ่นและปลอดภัย</p>
+                    </div>
+                </button>
+                <button onclick="selectLandmark('sensitive')" id="btn-sensitive" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-sensitive">3</span>
+                        <i data-lucide="waves" class="w-5 h-5 text-blue-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">ทะเลสาบจันทรา</h3>
+                        <p class="text-xs text-slate-400">ผืนน้ำแปรปรวนตามกระแสอารมณ์</p>
+                    </div>
+                </button>
+                <button onclick="selectLandmark('nostalgic')" id="btn-nostalgic" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-nostalgic">4</span>
+                        <i data-lucide="archive" class="w-5 h-5 text-amber-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">หอจดหมายเหตุอดีต</h3>
+                        <p class="text-xs text-slate-400">คลังเก็บความทรงจำและอดีต</p>
+                    </div>
+                </button>
+                <button onclick="selectLandmark('loyal')" id="btn-loyal" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-loyal">5</span>
+                        <i data-lucide="heart-handshake" class="w-5 h-5 text-rose-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">ย่านสะพานสายใยซื่อสัตย์</h3>
+                        <p class="text-xs text-slate-400">ความมั่นคงที่ไม่มีวันสั่นคลอน</p>
+                    </div>
+                </button>
+                <button onclick="selectLandmark('imaginative')" id="btn-imaginative" class="landmark-btn p-5 rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 text-left transition duration-300 flex flex-col justify-between h-40">
+                    <div class="flex items-center justify-between w-full">
+                        <span class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 font-bold" id="badge-imaginative">6</span>
+                        <i data-lucide="palette" class="w-5 h-5 text-purple-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-title font-medium text-slate-200 text-sm sm:text-base">สวนลอยแห่งจินตนาการ</h3>
+                        <p class="text-xs text-slate-400">จุดประกายศิลปะและความคิดฝัน</p>
+                    </div>
+                </button>
+            </div>
+            <p class="text-xs text-slate-500 mt-4 text-center">สัญลักษณ์ "♋" ของเมืองถูกถักทอในโครงสร้างวิศวกรรมผังเมืองทั้งหมด</p>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-between bg-slate-900/60 border border-slate-800/80 rounded-3xl p-6 relative">
+            <div id="landmark-details" class="transition-opacity duration-300">
+                <div class="flex items-center gap-3 mb-6">
+                    <div id="landmark-icon-bg" class="w-12 h-12 rounded-2xl flex items-center justify-center text-sky-400">
+                        <i id="landmark-icon" data-lucide="map" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs text-sky-400 tracking-wider block uppercase font-medium">รายละเอียดสถานที่</span>
+                        <h3 id="landmark-title" class="font-title text-2xl font-bold text-slate-100">คลิกเลือกเพื่อเข้าชมเมือง</h3>
+                    </div>
+                </div>
+                <div class="w-full h-48 rounded-2xl bg-slate-950/80 border border-slate-800 flex items-center justify-center mb-6 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-slate-950/60 flex items-center justify-center p-4">
+                        <p id="landmark-visual" class="text-sm text-slate-400 text-center italic"></p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-xs text-sky-400 font-semibold tracking-wider uppercase mb-1">ลักษณะที่สอดคล้อง</h4>
+                        <p id="landmark-zodiac-trait" class="text-sm font-medium text-slate-200">-</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xs text-sky-400 font-semibold tracking-wider uppercase mb-1">บทวิเคราะห์โครงสร้างเมือง</h4>
+                        <p id="landmark-desc" class="text-sm text-slate-400 leading-relaxed">
+                            ชาวเมืองลูนาเรียขึ้นชื่อเรื่องความละเอียดอ่อนและการถนอมใจดั่งสิ่งล้ำค่า สถาปัตยกรรมเหล่านี้ออกแบบขึ้นเพื่อให้สอดรับกับวิถีชีวิตดั้งเดิมอันเปี่ยมสุข
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-slate-800/80">
+                <div class="bg-sky-950/30 border border-sky-400/15 rounded-xl p-4 flex gap-3">
+                    <i data-lucide="info" class="w-5 h-5 text-sky-400 flex-shrink-0 mt-0.5"></i>
+                    <div class="text-xs text-slate-300 leading-relaxed">
+                        <strong class="text-sky-300 block mb-1">ความลับของกรกฎ:</strong>
+                        แม้กำแพงป้อมปราการชั้นนอกจะดูหนาและเจาะผ่านยากเพียงใด แต่ภายในเขตราษฎรได้รับการดูแลและต้อนรับอย่างแสนวิเศษที่สุดเสมอ
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

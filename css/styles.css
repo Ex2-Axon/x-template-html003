@@ -1,0 +1,64 @@
+body {
+    font-family: 'Sarabun', sans-serif;
+    scroll-behavior: smooth;
+}
+.font-title {
+    font-family: 'Mitr', sans-serif;
+}
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #38bdf8;
+}
+/* Star Animation Background */
+.star {
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+    animation: twinkle var(--duration, 3s) infinite ease-in-out var(--delay, 0s);
+}
+@keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.2); }
+}
+/* Waves decoration for Water Element */
+.water-wave {
+    animation: wave 12s linear infinite;
+}
+@keyframes wave {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-25%); }
+    100% { transform: translateX(0); }
+}
+/* Moon Glow Effect */
+.moon-glow {
+    box-shadow: 0 0 50px 10px rgba(186, 230, 253, 0.3);
+}
+
+/* Component layout spacing */
+main > div[data-include] {
+    padding: 1rem 0;
+}
+
+main > div[data-include]:first-child {
+    padding-top: 0;
+}
+
+main > div[data-include]:last-child {
+    padding-bottom: 0;
+}
+
+@media (min-width: 1024px) {
+    main > div[data-include] {
+        padding: 2rem 0;
+    }
+}

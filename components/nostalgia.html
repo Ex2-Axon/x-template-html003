@@ -1,0 +1,56 @@
+<section id="nostalgia" class="py-20 px-4 max-w-7xl mx-auto border-b border-slate-900">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-6">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-400/20 text-xs font-medium">
+                <i data-lucide="hourglass" class="w-3.5 h-3.5"></i>
+                <span>Nostalgic: คนที่ผูกพันกับความทรงจำอดีต</span>
+            </div>
+            <h2 class="font-title text-3xl sm:text-4xl font-bold text-slate-100">
+                หอเก็บความทรงจำของชาวเมือง (The Nostalgia Vault)
+            </h2>
+            <p class="text-slate-400 leading-relaxed">
+                หนึ่งในจุดเด่นที่น่าอัศจรรย์ใจที่สุดของคนราศีกรกฎ คือการจดจำเรื่องราวในอดีตได้อย่างแม่นยำ ลึกซึ้ง และมักเก็บสะสมสิ่งของที่มีคุณค่าทางจิตใจ 
+            </p>
+            <p class="text-slate-400 leading-relaxed">
+                ที่นี่คือคลังเก็บจดหมายเก่า ภาพประทับใจ หรือเศษชิ้นส่วนอารมณ์จากอดีตของเมืองลูนาเรีย คุณสามารถเขียนจดหมายฝากความทรงจำไว้ในกำแพงหินแห่งอดีตนี้ เพื่อระลึกถึงความสุขเก่าๆ
+            </p>
+            <div class="space-y-3 pt-2">
+                <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                    <span class="text-sm text-slate-300">เป็นจุดสะสมของโบราณที่มีเรื่องราว</span>
+                </div>
+                <div class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5"></i>
+                    <span class="text-sm text-slate-300">เครื่องบันทึกห้วงความรู้สึกครั้งแรกของชีวิต</span>
+                </div>
+            </div>
+        </div>
+        <div class="lg:col-span-7 bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 sm:p-8 relative">
+            <div class="absolute top-4 right-4 text-amber-400/20 pointer-events-none">
+                <i data-lucide="archive" class="w-20 h-20"></i>
+            </div>
+            <h3 class="font-title text-xl font-bold text-slate-100 mb-4 flex items-center gap-2">
+                <i data-lucide="pen-tool" class="w-5 h-5 text-amber-400"></i>
+                <span>จารึกความทรงจำของคุณไว้กับลูนาเรีย</span>
+            </h3>
+            <form id="memory-form" onsubmit="addMemory(event)" class="space-y-4 mb-6">
+                <div>
+                    <label for="author" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">ผู้เดินทางผ่านกาลเวลา</label>
+                    <input type="text" id="author" placeholder="เช่น ผู้มาเยือนกรกฎ หรือ ชื่อราศีของคุณ" class="w-full bg-slate-950 border border-slate-800 focus:border-amber-400 focus:outline-none rounded-xl px-4 py-3 text-sm text-slate-100 transition duration-150" required>
+                </div>
+                <div>
+                    <label for="memory-text" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1.5">ความทรงจำที่คุณไม่มีวันลืม</label>
+                    <textarea id="memory-text" rows="3" placeholder="ระบุความสุข ความรัก หรือของชิ้นพิเศษในวัยเด็ก ที่คุณอยากเก็บไว้อย่างเหนียวแน่นชั่วนิรันดร์..." class="w-full bg-slate-950 border border-slate-800 focus:border-amber-400 focus:outline-none rounded-xl px-4 py-3 text-sm text-slate-100 transition duration-150 resize-none" required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold px-6 py-3 rounded-xl transition duration-150 flex items-center justify-center gap-2">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>จารึกเก็บไว้ในกำแพงหินความทรงจำ</span>
+                </button>
+            </form>
+            <div>
+                <h4 class="text-xs font-semibold text-amber-400 uppercase tracking-wider mb-3">จดหมายเหตุล่าสุดในคลัง</h4>
+                <div class="space-y-3 max-h-56 overflow-y-auto pr-2" id="memories-container"></div>
+            </div>
+        </div>
+    </div>
+</section>
